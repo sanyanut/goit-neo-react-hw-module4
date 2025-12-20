@@ -1,0 +1,11 @@
+.load_more {
+  width: fit-content;
+  margin: 16px auto;
+  font-size: 16px;
+  padding: 10px 20px;
+  border: none;
+  background: #bc8aea;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 8px;
+}
