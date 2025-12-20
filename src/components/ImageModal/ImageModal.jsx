@@ -35,7 +35,6 @@ const ImageModal = ({photo, isOpen, onRequestClose}) => {
           {photo.user?.total_likes > 0 && <p>Total Likes: {photo.user?.total_likes}</p>}
         </div>
       </div>
-
     </Modal>
   )
 }

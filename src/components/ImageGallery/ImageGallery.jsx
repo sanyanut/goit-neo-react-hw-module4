@@ -39,7 +39,8 @@ const ImageGallery = ({photos, handleModal}) => {
 }
 
 ImageGallery.propTypes = {
-  photos: PropTypes.array.isRequired,
+  photos: PropTypes.arrayOf(PropTypes.object).isRequired,
+  handleModal: PropTypes.func.isRequired
 }
 
 export default ImageGallery;
